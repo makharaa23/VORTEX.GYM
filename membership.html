@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gym Membership Plans in Tbilisi | VORTEX Gym</title>
+  <meta name="description" content="Compare Starter, Unlimited, and Pro Annual plans at VORTEX Gym, a premium gym in Tbilisi. Every plan includes a trial workout.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VORTEX Gym">
+  <meta property="og:title" content="Gym Membership Plans in Tbilisi | VORTEX Gym">
+  <meta property="og:description" content="Compare Starter, Unlimited, and Pro Annual gym plans in Tbilisi. Every VORTEX Gym plan includes a trial workout.">
+  <meta property="og:locale" content="en_GE">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gym">
+<header>
+  <a href="index.html" class="logo">VORTEX Gym</a>
+  <input type="checkbox" id="mn" class="menu-toggle" aria-label="Toggle navigation menu"><label for="mn" class="burger" aria-hidden="true">&#9776;</label>
+  <nav id="site-nav"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Freedom+Square+Tbilisi+Georgia" target="_blank" rel="noopener noreferrer">Location</a><a class="mobile-nav-link" href="membership.html">Membership</a><a class="mobile-nav-link" href="journal.html">Your Journal</a><div class="language-switcher mobile-language-switcher"><button class="language-toggle" type="button" aria-label="Change language" aria-haspopup="true" aria-expanded="false"><span data-language-current>EN</span></button><div class="language-menu" hidden><button type="button" data-language="ka">ქართული</button><button type="button" data-language="ru">Русский</button><button type="button" data-language="en">English</button></div></div><a class="mobile-nav-link" href="shop.html">Shop</a><a class="mobile-nav-link" href="shop.html#cart">Cart</a><a class="mobile-nav-link" href="login.html">Login</a></nav>
+  <div class="right"><a class="btn membership-shortcut" href="membership.html"><img class="membership-avatar" src="img/membership-avatar.png" alt="" aria-hidden="true"><span>Membership</span></a><a class="btn journal-shortcut" href="journal.html" aria-label="YOUR JOURNAL"><span class="journal-shortcut-icon" aria-hidden="true">J</span><span class="journal-shortcut-label" aria-hidden="true">YOUR JOURNAL</span></a><div class="language-switcher"><button class="language-toggle" type="button" aria-label="Change language" aria-haspopup="true" aria-expanded="false"><span data-language-current>EN</span></button><div class="language-menu" hidden><button type="button" data-language="ka">ქართული</button><button type="button" data-language="ru">Русский</button><button type="button" data-language="en">English</button></div></div><a class="btn shop-shortcut" href="shop.html"><svg class="shop-cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>SHOP NOW</a><a class="btn cart" href="shop.html#cart"><img class="cart-icon" src="img/cart-fast-icon.png" alt="" aria-hidden="true">CART <b id="cart-count">0</b></a><a href="login.html" class="login"><span class="ltxt">Login</span></a></div>
+</header>
+<main>
+  <div class="ph"><h1 class="t">Membership</h1><p class="sub">Choose the membership that matches your rhythm. Every plan includes a trial workout.</p></div>
+  <section><h2 class="t rv">Plans</h2><div class="grid">
+    <div class="card rv"><h3>Starter</h3><div class="price">79 GEL<small> / month</small></div><ul><li>8 visits per month</li><li>Group classes</li><li>Showers and locker</li></ul><a href="#register" class="btn">Choose</a></div>
+    <div class="card hot rv"><h3>Unlimited</h3><div class="price">129 GEL<small> / month</small></div><ul><li>Unlimited visits</li><li>All group classes</li><li>Weekly shake</li><li>Personal plan</li></ul><a href="#register" class="btn">Choose</a></div>
+    <div class="card rv"><h3>Pro Annual</h3><div class="price">1190 GEL<small> / year</small></div><ul><li>Unlimited visits</li><li>4 personal training sessions</li><li>Nutrition plan</li><li>Guest pass</li></ul><a href="#register" class="btn">Choose</a></div>
+  </div></section>
+  <section id="trainer-calculator" class="trainer-calculator">
+    <div class="calculator-heading">
+      <p class="k">Personal Training Guide</p>
+      <h2 class="t">Find Your Starting Training Range</h2>
+      <p class="sub">Enter your details for a general fitness and training recommendation.</p>
+    </div>
+    <form id="fitness-calculator" class="calculator-form">
+      <div class="calculator-fields">
+        <div><label for="age">Age</label><input id="age" name="age" type="number" min="14" max="100" placeholder="25" required></div>
+        <div><label for="height">Height (cm)</label><input id="height" name="height" type="number" min="120" max="230" placeholder="175" required></div>
+        <div><label for="weight">Weight (kg)</label><input id="weight" name="weight" type="number" min="35" max="250" step="0.1" placeholder="70" required></div>
+      </div>
+      <button class="btn" type="submit">Calculate Recommendation</button>
+    </form>
+    <div id="fitness-result" class="fitness-result" aria-live="polite">
+      <p>Complete the fields above to receive your suggested starting range.</p>
+    </div>
+  </section>
+</main>
+<div class="ov" id="register">
+  <div class="modal"><a href="#" class="x" aria-label="Close">&times;</a><h2>Registration</h2>
+    <form action="#" method="post">
+      <label for="nm">Full name</label><input id="nm" name="name" required autocomplete="name">
+      <label for="em">Email</label><input id="em" name="email" type="email" required>
+      <label for="tl">Phone</label><input id="tl" name="tel" type="tel" pattern="[0-9 +]{9,15}" required>
+      <label for="pw">Password</label><input id="pw" name="pw" type="password" minlength="6" required>
+      <label class="chk"><input type="checkbox" required> I have read and agree to the Terms and Conditions for creating and using my VORTEX Gym account.</label>
+      <button class="btn">Register</button>
+    </form>
+  </div>
+</div>
+<div class="ov" id="login">
+  <div class="modal"><a href="#" class="x" aria-label="Close">&times;</a><h2>Login</h2>
+    <form action="#" method="post">
+      <label for="le">Email</label><input id="le" type="email" required>
+      <label for="lp">Password</label><input id="lp" type="password" minlength="6" required>
+      <button class="btn">Login</button>
+    </form>
+    <p class="sw">New here? <a href="#register">Create an account</a></p>
+  </div>
+</div>
+<footer>&copy; 2026 VORTEX Gym - Functional Fitness Studio</footer>
+<script src="i18n.js"></script>
+<script>
+const fitnessResult = document.getElementById('fitness-result');
+let lastFitnessCalculation = null;
+
+function fitnessText(key) {
+  return window.vortexI18n ? window.vortexI18n.t(key) : key;
+}
+
+function renderFitnessRecommendation() {
+  if (!lastFitnessCalculation) return;
+  const { age, height, weight } = lastFitnessCalculation;
+  const heightMeters = height / 100;
+  const bmi = weight / (heightMeters * heightMeters);
+  let bmiStatus = 'within the normal range';
+  let activity = '3-4 moderate sessions per week';
+  let range = 'Light to moderate loads';
+
+  if (bmi < 18.5) {
+    bmiStatus = 'below the normal range';
+    activity = '3 strength sessions and 1-2 light cardio sessions per week';
+    range = 'Moderate loads with controlled technique';
+  } else if (bmi >= 25 && bmi < 30) {
+    bmiStatus = 'above the normal range';
+    activity = '3 strength sessions and 2-3 cardio or HIIT sessions per week';
+    range = 'Moderate loads, 2-3 sets of 8-12 repetitions';
+  } else if (bmi >= 30) {
+    bmiStatus = 'in the high range';
+    activity = '2-3 low-impact sessions and 2 strength sessions per week';
+    range = 'Start with light resistance and gradually increase';
+  } else {
+    range = 'Moderate loads, 3 sets of 8-12 repetitions';
+  }
+
+  if (age >= 50) {
+    activity = '2-3 strength sessions, low-impact cardio and 1 mobility session per week';
+  }
+
+  fitnessResult.innerHTML =
+    '<h3>' + fitnessText('Estimated Starting Recommendation') + '</h3>' +
+    '<p><strong>' + fitnessText('BMI:') + '</strong> ' + bmi.toFixed(1) + ' - ' + fitnessText(bmiStatus) + '</p>' +
+    '<p><strong>' + fitnessText('Suggested schedule:') + '</strong> ' + fitnessText(activity) + '</p>' +
+    '<p><strong>' + fitnessText('Training load:') + '</strong> ' + fitnessText(range) + '</p>' +
+    '<p class="fitness-note">' + fitnessText('This is general guidance, not medical advice. Consult a coach or healthcare professional before starting an intensive program.') + '</p>';
+}
+
+document.getElementById('fitness-calculator').addEventListener('submit', function(event) {
+  event.preventDefault();
+  lastFitnessCalculation = {
+    age: Number(document.getElementById('age').value),
+    height: Number(document.getElementById('height').value),
+    weight: Number(document.getElementById('weight').value)
+  };
+  renderFitnessRecommendation();
+});
+
+document.addEventListener('vortex-language-change', renderFitnessRecommendation);
+</script>
+<script src="cart-count.js"></script>
+</body>
+</html>

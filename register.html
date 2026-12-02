@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register | VORTEX Gym</title>
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="Create your VORTEX Gym account to get started with membership and training.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VORTEX Gym">
+  <meta property="og:title" content="Create an Account | VORTEX Gym">
+  <meta property="og:description" content="Create your VORTEX Gym account to get started with membership and training.">
+  <meta property="og:locale" content="en_GE">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page register-form-page">
+<header>
+  <a href="index.html" class="logo">VORTEX Gym</a>
+  <input type="checkbox" id="mn" class="menu-toggle" aria-label="Toggle navigation menu">
+  <label for="mn" class="burger" aria-hidden="true">&#9776;</label>
+  <nav id="site-nav">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Freedom+Square+Tbilisi+Georgia" target="_blank" rel="noopener noreferrer">Location</a>
+    <a class="mobile-nav-link" href="membership.html">Membership</a>
+    <a class="mobile-nav-link" href="journal.html">Your Journal</a>
+    <div class="language-switcher mobile-language-switcher"><button class="language-toggle" type="button" aria-label="Change language" aria-haspopup="true" aria-expanded="false"><span data-language-current>EN</span></button><div class="language-menu" hidden><button type="button" data-language="ka">ქართული</button><button type="button" data-language="ru">Русский</button><button type="button" data-language="en">English</button></div></div>
+    <a class="mobile-nav-link" href="shop.html">Shop</a>
+    <a class="mobile-nav-link" href="shop.html#cart">Cart</a>
+    <a class="mobile-nav-link" href="login.html">Login</a>
+  </nav>
+  <div class="right">
+    <a class="btn membership-shortcut" href="membership.html"><img class="membership-avatar" src="img/membership-avatar.png" alt="" aria-hidden="true"><span>Membership</span></a>
+    <a class="btn journal-shortcut" href="journal.html" aria-label="YOUR JOURNAL"><span class="journal-shortcut-icon" aria-hidden="true">J</span><span class="journal-shortcut-label" aria-hidden="true">YOUR JOURNAL</span></a>
+    <div class="language-switcher"><button class="language-toggle" type="button" aria-label="Change language" aria-haspopup="true" aria-expanded="false"><span data-language-current>EN</span></button><div class="language-menu" hidden><button type="button" data-language="ka">ქართული</button><button type="button" data-language="ru">Русский</button><button type="button" data-language="en">English</button></div></div>
+    <a class="btn shop-shortcut" href="shop.html"><svg class="shop-cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>SHOP NOW</a>
+    <a class="btn cart" href="shop.html#cart"><img class="cart-icon" src="img/cart-fast-icon.png" alt="" aria-hidden="true">CART <b id="cart-count">0</b></a>
+    <a href="login.html" class="login"><span class="ltxt">Login</span></a>
+  </div>
+</header>
+<main class="login-layout">
+  <section class="login-panel" aria-labelledby="register-title">
+    <h1 id="register-title">Create an account</h1>
+    <p class="sub">Join the VORTEX Gym community.</p>
+    <form action="#" method="post">
+      <label for="register-name">Full name</label>
+      <input id="register-name" name="name" required autocomplete="name">
+      <label for="register-email">Email</label>
+      <input id="register-email" name="email" type="email" required autocomplete="email" placeholder="name@mail.com">
+      <label for="register-phone">Phone</label>
+      <input id="register-phone" name="tel" type="tel" pattern="[0-9 +]{9,15}" required autocomplete="tel">
+      <label for="register-password">Password</label>
+      <input id="register-password" name="pw" type="password" minlength="6" required autocomplete="new-password">
+      <label class="chk"><input type="checkbox" required> I have read and agree to the Terms and Conditions for creating and using my VORTEX Gym account.</label>
+      <button class="btn" type="submit">Register</button>
+    </form>
+    <p class="sw">Already have an account? <a href="login.html">Login</a></p>
+  </section>
+</main>
+<footer>&copy; 2026 VORTEX Gym - Functional Fitness Studio</footer>
+<script src="i18n.js"></script>
+<script src="cart-count.js"></script>
+</body>
+</html>
